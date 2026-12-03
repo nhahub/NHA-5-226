@@ -1,0 +1,10 @@
+﻿Audit_Item,Result
+Forecast types detected,Baseline and Adjusted
+Baseline records,227059
+Adjusted records,53741
+Sites containing both types,6
+Parts containing both types,300
+Months containing both types,36
+Exact shared date-site-part keys,0
+Direct model comparison,NOT VALID — no shared comparison grain
+Source data modification,No source records modified

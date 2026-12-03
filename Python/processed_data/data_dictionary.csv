@@ -1,0 +1,169 @@
+﻿Table_Name,Column_Name,Pandas_Data_Type,Missing_Values,Unique_Values,Description,Definition_Status
+supplier_delivery_scorecard,supplier_id,string,0,40,Supplier identifier.,DEFINED
+supplier_delivery_scorecard,Total_Orders,int64,0,40,Total number of purchase orders represented.,DEFINED
+supplier_delivery_scorecard,On_Time_Orders,int64,0,39,Number of purchase orders classified as on time.,DEFINED
+supplier_delivery_scorecard,Late_Orders,int64,0,40,Number of purchase orders classified as late.,DEFINED
+supplier_delivery_scorecard,Fully_Received_Orders,int64,0,40,Number of purchase orders whose received quantity met or exceeded ordered quantity.,DEFINED
+supplier_delivery_scorecard,OTIF_Orders,int64,0,38,Number of purchase orders that were both on time and fully received.,DEFINED
+supplier_delivery_scorecard,Total_Ordered_Qty,int64,0,40,Total ordered quantity represented.,DEFINED
+supplier_delivery_scorecard,Total_Received_Qty,int64,0,40,Total received quantity represented.,DEFINED
+supplier_delivery_scorecard,Average_Late_Days,float64,0,32,Average delay days calculated over late purchase orders only.,DEFINED
+supplier_delivery_scorecard,On_Time_Rate (%),float64,0,40,Percentage of purchase orders classified as on time.,DEFINED
+supplier_delivery_scorecard,Late_Rate (%),float64,0,40,Percentage of purchase orders classified as late.,DEFINED
+supplier_delivery_scorecard,Order_Fulfillment_Rate (%),float64,0,39,Percentage of purchase orders classified as fully received.,DEFINED
+supplier_delivery_scorecard,OTIF_Rate (%),float64,0,39,Percentage of purchase orders that were both on time and fully received.,DEFINED
+supplier_delivery_scorecard,Quantity_Fulfillment_Rate (%),float64,0,40,"Received quantity divided by ordered quantity, expressed as a percentage.",DEFINED
+supplier_quality_scorecard,supplier_id,string,0,40,Supplier identifier.,DEFINED
+supplier_quality_scorecard,quality_Total_Incidents,int64,0,19,Total number of recorded quality incidents.,DEFINED_BY_DOMAIN_PREFIX
+supplier_quality_scorecard,quality_Total_Scrap_Qty,int64,0,19,Total quantity recorded as scrap.,DEFINED_BY_DOMAIN_PREFIX
+supplier_quality_scorecard,quality_Estimated_Scrap_Cost,float64,0,40,Estimated Scrap Material Value (USD) = scrap quantity multiplied by Standard Unit Cost (USD) from parts_master; current master cost is applied to historical incidents because effective-dated cost history is unavailable. This is not verified accounting loss.,DEFINED_BY_DOMAIN_PREFIX
+supplier_quality_scorecard,quality_Critical_Incidents,int64,0,6,"Count of supplier incidents whose defect_severity value, after trimming and case normalization, equals 'critical'.",DEFINED_FROM_TRANSFORMATION
+supplier_quality_scorecard,quality_Major_Incidents,int64,0,8,Count of supplier incidents whose normalized defect_severity equals 'major'.,DEFINED_FROM_TRANSFORMATION
+supplier_quality_scorecard,quality_Minor_Incidents,int64,0,13,Count of supplier incidents whose normalized defect_severity equals 'minor'.,DEFINED_FROM_TRANSFORMATION
+supplier_quality_scorecard,quality_Affected_Parts,int64,0,9,Count of distinct part IDs associated with the supplier's quality incidents.,DEFINED_FROM_TRANSFORMATION
+supplier_quality_scorecard,quality_Affected_Sites,int64,0,6,Count of distinct site IDs associated with the supplier's quality incidents.,DEFINED_FROM_TRANSFORMATION
+supplier_quality_scorecard,quality_First_Incident_Date,object,0,37,Earliest quality incident date represented for the supplier.,DEFINED
+supplier_quality_scorecard,quality_Last_Incident_Date,object,0,38,Latest quality incident date represented for the supplier.,DEFINED
+supplier_quality_scorecard,quality_Total_Orders,int64,0,40,Total number of purchase orders represented.,DEFINED_BY_DOMAIN_PREFIX
+supplier_quality_scorecard,quality_Incidents_Per_100_POs,float64,0,35,"Distinct incident count divided by supplier purchase order count, multiplied by 100.",DEFINED_FROM_TRANSFORMATION
+supplier_quality_scorecard,quality_Scrap_Qty_Per_100_POs,float64,0,37,"Total scrap quantity divided by supplier purchase order count, multiplied by 100.",DEFINED_FROM_TRANSFORMATION
+supplier_quality_scorecard,quality_Estimated_Scrap_Cost_Per_PO,float64,0,40,Estimated scrap cost divided by supplier purchase order count; monetary unit follows the source unit_cost basis.,DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,supplier_id,string,0,40,Supplier identifier.,DEFINED
+supplier_inventory_exposure,Total_Records,int64,0,11,Number of inventory records represented.,DEFINED
+supplier_inventory_exposure,Unique_Parts,int64,0,11,Number of distinct parts represented.,DEFINED
+supplier_inventory_exposure,Total_On_Hand_Qty,int64,0,40,Sum of on-hand inventory quantities across represented records.,DEFINED
+supplier_inventory_exposure,Average_On_Hand_Qty,float64,0,40,Average on-hand inventory quantity across represented records.,DEFINED
+supplier_inventory_exposure,Total_Blocked_Qty,int64,0,38,Sum of blocked inventory quantities across represented records.,DEFINED
+supplier_inventory_exposure,Total_Available_Inventory_Qty,int64,0,40,Sum of available inventory quantities across represented records.,DEFINED
+supplier_inventory_exposure,Total_Consumption_Qty,int64,0,40,Sum of consumption quantities represented.,DEFINED
+supplier_inventory_exposure,Total_Forecast_Qty,int64,0,40,Sum of forecast quantities represented.,DEFINED
+supplier_inventory_exposure,Total_Backorder_Qty,int64,0,33,Sum of backorder quantities across represented records.,DEFINED
+supplier_inventory_exposure,Zero_On_Hand_Records,int64,0,26,Count of inventory snapshot records flagged as having zero on-hand quantity.,DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,Backorder_Records,int64,0,29,Count of inventory snapshot records flagged as having a backorder.,DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,Blocked_Stock_Records,int64,0,30,Count of inventory snapshot records flagged as containing blocked stock.,DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,Negative_Available_Records,int64,0,1,Count of inventory snapshot records flagged with negative available inventory.,DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,Zero_On_Hand_Rate_Pct,float64,0,30,"Zero-on-hand inventory records divided by all inventory records for the supplier, multiplied by 100.",DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,Backorder_Record_Rate_Pct,float64,0,31,"Backorder inventory records divided by all inventory records for the supplier, multiplied by 100.",DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,Blocked_Stock_Record_Rate_Pct,float64,0,29,"Blocked-stock inventory records divided by all inventory records for the supplier, multiplied by 100.",DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,Blocked_Qty_Rate_Pct,float64,0,10,"Blocked quantity divided by total on-hand quantity, expressed as a percentage.",DEFINED
+supplier_inventory_exposure,Average_Backorder_Qty_Per_Record,float64,0,9,Total backorder quantity divided by the number of inventory records represented.,DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,Supplier_Parts_Count,int64,0,11,Count of distinct parts assigned to the supplier in the parts master.,DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,Average_Lead_Time_Days,float64,0,39,Arithmetic mean of lead_time_days across the supplier's assigned parts.,DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,Maximum_Lead_Time_Days,int64,0,24,Maximum lead_time_days across the supplier's assigned parts.,DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,Average_Part_Unit_Cost,float64,0,40,Arithmetic mean of unit_cost across the supplier's assigned parts; currency and valuation basis are inherited from the source and remain unconfirmed.,DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,Critical_Parts_Count,int64,0,6,Count of supplier-assigned parts whose criticality_class is exactly 'A' in the source transformation. Confirm that class A is the approved business definition of critical.,DEFINED_FROM_TRANSFORMATION
+supplier_inventory_exposure,High_Risk_Parts_Count,int64,0,2,"Count of supplier-assigned parts whose supplier_risk_class, after trimming and case normalization, equals 'high'. Confirm that 'high' is the approved risk category label.",DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,supplier_id,string,0,40,Supplier identifier.,DEFINED
+integrated_supplier_scorecard,delivery_Total_Orders,int64,0,40,Total number of purchase orders represented.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,delivery_On_Time_Orders,int64,0,39,Number of purchase orders classified as on time.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,delivery_Late_Orders,int64,0,40,Number of purchase orders classified as late.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,delivery_Fully_Received_Orders,int64,0,40,Number of purchase orders whose received quantity met or exceeded ordered quantity.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,delivery_OTIF_Orders,int64,0,38,Number of purchase orders that were both on time and fully received.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,delivery_Total_Ordered_Qty,int64,0,40,Total ordered quantity represented.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,delivery_Total_Received_Qty,int64,0,40,Total received quantity represented.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,delivery_Average_Late_Days,float64,0,32,Average delay days calculated over late purchase orders only.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,delivery_On_Time_Rate (%),float64,0,40,Percentage of purchase orders classified as on time.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,delivery_Late_Rate (%),float64,0,40,Percentage of purchase orders classified as late.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,delivery_Order_Fulfillment_Rate (%),float64,0,39,Percentage of purchase orders classified as fully received.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,delivery_OTIF_Rate (%),float64,0,39,Percentage of purchase orders that were both on time and fully received.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,delivery_Quantity_Fulfillment_Rate (%),float64,0,40,"Received quantity divided by ordered quantity, expressed as a percentage.",DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,quality_Total_Incidents,int64,0,19,Total number of recorded quality incidents.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,quality_Total_Scrap_Qty,int64,0,19,Total quantity recorded as scrap.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,quality_Estimated_Scrap_Cost,float64,0,40,Estimated Scrap Material Value (USD) = scrap quantity multiplied by Standard Unit Cost (USD) from parts_master; current master cost is applied to historical incidents because effective-dated cost history is unavailable. This is not verified accounting loss.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,quality_Critical_Incidents,int64,0,6,"Count of supplier incidents whose defect_severity value, after trimming and case normalization, equals 'critical'.",DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,quality_Major_Incidents,int64,0,8,Count of supplier incidents whose normalized defect_severity equals 'major'.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,quality_Minor_Incidents,int64,0,13,Count of supplier incidents whose normalized defect_severity equals 'minor'.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,quality_Affected_Parts,int64,0,9,Count of distinct part IDs associated with the supplier's quality incidents.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,quality_Affected_Sites,int64,0,6,Count of distinct site IDs associated with the supplier's quality incidents.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,quality_First_Incident_Date,object,0,37,Earliest quality incident date represented for the supplier.,DEFINED
+integrated_supplier_scorecard,quality_Last_Incident_Date,object,0,38,Latest quality incident date represented for the supplier.,DEFINED
+integrated_supplier_scorecard,quality_Total_Orders,int64,0,40,Total number of purchase orders represented.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,quality_Incidents_Per_100_POs,float64,0,35,"Distinct incident count divided by supplier purchase order count, multiplied by 100.",DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,quality_Scrap_Qty_Per_100_POs,float64,0,37,"Total scrap quantity divided by supplier purchase order count, multiplied by 100.",DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,quality_Estimated_Scrap_Cost_Per_PO,float64,0,40,Estimated scrap cost divided by supplier purchase order count; monetary unit follows the source unit_cost basis.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,delivery_quality_status,category,0,1,"Pandas outer-join indicator for supplier_id between delivery and quality scorecards: 'both', 'left_only', or 'right_only'.",DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_Total_Records,int64,0,11,Number of inventory records represented.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,inventory_Unique_Parts,int64,0,11,Number of distinct parts represented.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,inventory_Total_On_Hand_Qty,int64,0,40,Sum of on-hand inventory quantities across represented records.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,inventory_Average_On_Hand_Qty,float64,0,40,Average on-hand inventory quantity across represented records.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,inventory_Total_Blocked_Qty,int64,0,38,Sum of blocked inventory quantities across represented records.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,inventory_Total_Available_Inventory_Qty,int64,0,40,Sum of available inventory quantities across represented records.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,inventory_Total_Consumption_Qty,int64,0,40,Sum of consumption quantities represented.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,inventory_Total_Forecast_Qty,int64,0,40,Sum of forecast quantities represented.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,inventory_Total_Backorder_Qty,int64,0,33,Sum of backorder quantities across represented records.,DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,inventory_Zero_On_Hand_Records,int64,0,26,Count of inventory snapshot records flagged as having zero on-hand quantity.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_Backorder_Records,int64,0,29,Count of inventory snapshot records flagged as having a backorder.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_Blocked_Stock_Records,int64,0,30,Count of inventory snapshot records flagged as containing blocked stock.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_Negative_Available_Records,int64,0,1,Count of inventory snapshot records flagged with negative available inventory.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_Zero_On_Hand_Rate_Pct,float64,0,30,"Zero-on-hand inventory records divided by all inventory records for the supplier, multiplied by 100.",DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_Backorder_Record_Rate_Pct,float64,0,31,"Backorder inventory records divided by all inventory records for the supplier, multiplied by 100.",DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_Blocked_Stock_Record_Rate_Pct,float64,0,29,"Blocked-stock inventory records divided by all inventory records for the supplier, multiplied by 100.",DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_Blocked_Qty_Rate_Pct,float64,0,10,"Blocked quantity divided by total on-hand quantity, expressed as a percentage.",DEFINED_BY_DOMAIN_PREFIX
+integrated_supplier_scorecard,inventory_Average_Backorder_Qty_Per_Record,float64,0,9,Total backorder quantity divided by the number of inventory records represented.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_Supplier_Parts_Count,int64,0,11,Count of distinct parts assigned to the supplier in the parts master.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_Average_Lead_Time_Days,float64,0,39,Arithmetic mean of lead_time_days across the supplier's assigned parts.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_Maximum_Lead_Time_Days,int64,0,24,Maximum lead_time_days across the supplier's assigned parts.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_Average_Part_Unit_Cost,float64,0,40,Arithmetic mean of unit_cost across the supplier's assigned parts; currency and valuation basis are inherited from the source and remain unconfirmed.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_Critical_Parts_Count,int64,0,6,Count of supplier-assigned parts whose criticality_class is exactly 'A' in the source transformation. Confirm that class A is the approved business definition of critical.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,inventory_High_Risk_Parts_Count,int64,0,2,"Count of supplier-assigned parts whose supplier_risk_class, after trimming and case normalization, equals 'high'. Confirm that 'high' is the approved risk category label.",DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,integrated_merge_status,category,0,1,"Pandas outer-join indicator for supplier_id when the delivery-quality result is joined to inventory: 'both', 'left_only', or 'right_only'.",DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,orders_count_difference,int64,0,1,Delivery scorecard Total_Orders minus quality scorecard Total_Orders for the supplier; zero indicates equal denominators.,DEFINED_FROM_TRANSFORMATION
+integrated_supplier_scorecard,orders_count_reconciliation,object,0,1,"Reconciliation label derived from orders_count_difference: 'MATCH' when the difference is zero, otherwise 'REVIEW'; 'NOT_AVAILABLE' if required source columns are absent.",DEFINED_FROM_TRANSFORMATION
+part_inventory_risk,part_id,string,0,300,Part identifier.,DEFINED
+part_inventory_risk,supplier_id_primary,string,0,40,Primary supplier identifier assigned to the part in the parts master.,DEFINED
+part_inventory_risk,part_family,string,0,8,Part family classification.,DEFINED
+part_inventory_risk,criticality_class,string,0,3,"Part criticality classification: A = Safety, B = Operational, C = Non-Critical (project-owner confirmed).",DEFINED
+part_inventory_risk,supplier_risk_class,string,0,3,Supplier risk classification assigned to the part; value high denotes a High-Risk supplier (project-owner confirmed).,DEFINED
+part_inventory_risk,unit_cost,float64,0,300,"Standard Unit Cost for the part, reported in USD under the project-approved valuation assumption; the source itself does not independently state currency or effective date.",DEFINED
+part_inventory_risk,lead_time_days,int64,0,64,Lead time in days associated with the part.,DEFINED
+part_inventory_risk,Total_Records,int64,0,1,Number of inventory records represented.,DEFINED
+part_inventory_risk,Average_On_Hand_Qty,float64,0,293,Average on-hand inventory quantity across represented records.,DEFINED
+part_inventory_risk,Average_Consumption_Qty,float64,0,205,Arithmetic mean of consumption_qty across the represented inventory history records for the part.,DEFINED_FROM_TRANSFORMATION
+part_inventory_risk,Average_Forecast_Qty,float64,0,215,Arithmetic mean of forecast_qty across the represented inventory history records for the part.,DEFINED_FROM_TRANSFORMATION
+part_inventory_risk,Total_Blocked_Qty,int64,0,79,Sum of blocked inventory quantities across represented records.,DEFINED
+part_inventory_risk,Total_Backorder_Qty,int64,0,76,Sum of backorder quantities across represented records.,DEFINED
+part_inventory_risk,Zero_On_Hand_Records,int64,0,37,Count of inventory snapshot records flagged as having zero on-hand quantity.,DEFINED_FROM_TRANSFORMATION
+part_inventory_risk,Backorder_Records,int64,0,44,Count of inventory snapshot records flagged as having a backorder.,DEFINED_FROM_TRANSFORMATION
+part_inventory_risk,Zero_On_Hand_Rate_Pct,float64,0,37,"Zero-on-hand inventory records divided by all inventory records for the supplier, multiplied by 100.",DEFINED_FROM_TRANSFORMATION
+part_inventory_risk,Backorder_Record_Rate_Pct,float64,0,44,"Backorder inventory records divided by all inventory records for the supplier, multiplied by 100.",DEFINED_FROM_TRANSFORMATION
+quality_incidents_enriched,incident_id,string,0,368,Quality incident identifier.,DEFINED
+quality_incidents_enriched,incident_date,datetime64[ns],0,307,Date of the quality incident.,DEFINED
+quality_incidents_enriched,part_id,string,0,196,Part identifier.,DEFINED
+quality_incidents_enriched,supplier_id,string,0,40,Supplier identifier.,DEFINED
+quality_incidents_enriched,site_id,string,0,6,Site identifier.,DEFINED
+quality_incidents_enriched,defect_severity,string,0,3,Recorded severity classification of the defect.,DEFINED
+quality_incidents_enriched,defect_type,string,0,6,Recorded category of the quality defect.,DEFINED
+quality_incidents_enriched,scrap_qty,int64,0,9,Quantity recorded as scrap.,DEFINED
+quality_incidents_enriched,unit_cost,float64,0,196,"Standard Unit Cost for the part, reported in USD under the project-approved valuation assumption; the source itself does not independently state currency or effective date.",DEFINED
+quality_incidents_enriched,supplier_id_primary,string,0,40,Primary supplier identifier assigned to the part in the parts master.,DEFINED
+quality_incidents_enriched,Supplier_Match_Status,object,0,1,Result of matching the incident supplier with the primary supplier assigned to the part.,DEFINED
+quality_incidents_enriched,Estimated_Scrap_Cost,float64,0,221,Estimated Scrap Material Value (USD) = scrap quantity multiplied by Standard Unit Cost (USD) from parts_master; current master cost is applied to historical incidents because effective-dated cost history is unavailable. This is not verified accounting loss.,DEFINED
+forecast_type_summary,forecast_type,string,0,2,"Forecast category, such as Baseline or Adjusted.",DEFINED
+forecast_type_summary,Records,int64,0,2,Number of records represented.,DEFINED
+forecast_type_summary,Unique_Dates,int64,0,1,Number of distinct dates represented.,DEFINED
+forecast_type_summary,Unique_Sites,int64,0,1,Number of distinct sites represented.,DEFINED
+forecast_type_summary,Unique_Parts,int64,0,1,Number of distinct parts represented.,DEFINED
+forecast_type_summary,Total_Actual,int64,0,2,Sum of actual consumption quantity represented.,DEFINED
+forecast_type_summary,Total_Forecast,int64,0,2,Sum of forecast quantity represented.,DEFINED
+forecast_type_summary,Record_Share_Pct,float64,0,2,"Share of records represented by the forecast type, expressed as a percentage.",DEFINED
+supplier_quality_by_severity,supplier_id,string,0,40,Supplier identifier.,DEFINED
+supplier_quality_by_severity,defect_severity,string,0,3,Recorded severity classification of the defect.,DEFINED
+supplier_quality_by_severity,Incident_Count,int64,0,13,Count of distinct incident_id values for the supplier and defect severity group.,DEFINED_FROM_TRANSFORMATION
+supplier_quality_by_severity,Scrap_Qty,int64,0,14,Sum of recorded scrap_qty for the supplier and defect severity group.,DEFINED_FROM_TRANSFORMATION
+supplier_quality_by_severity,Estimated_Scrap_Cost,float64,0,94,Estimated Scrap Material Value (USD) = scrap quantity multiplied by Standard Unit Cost (USD) from parts_master; current master cost is applied to historical incidents because effective-dated cost history is unavailable. This is not verified accounting loss.,DEFINED
+forecast_monthly_coverage,Month,object,0,36,Calendar month represented in the coverage summary.,DEFINED
+forecast_monthly_coverage,adjusted,int64,0,33,Number of Adjusted forecast records in the represented group.,DEFINED
+forecast_monthly_coverage,baseline,int64,0,33,Number of Baseline forecast records in the represented group.,DEFINED
+forecast_year_coverage,Year,int32,0,3,Calendar year represented in the coverage summary.,DEFINED
+forecast_year_coverage,adjusted,int64,0,3,Number of Adjusted forecast records in the represented group.,DEFINED
+forecast_year_coverage,baseline,int64,0,3,Number of Baseline forecast records in the represented group.,DEFINED
+forecast_site_coverage,site_id,string,0,6,Site identifier.,DEFINED
+forecast_site_coverage,adjusted,int64,0,5,Number of Adjusted forecast records in the represented group.,DEFINED
+forecast_site_coverage,baseline,int64,0,5,Number of Baseline forecast records in the represented group.,DEFINED
+forecast_part_coverage,part_id,string,0,300,Part identifier.,DEFINED
+forecast_part_coverage,adjusted,int64,0,96,Number of Adjusted forecast records in the represented group.,DEFINED
+forecast_part_coverage,baseline,int64,0,96,Number of Baseline forecast records in the represented group.,DEFINED
+forecast_grain_overlap,Overlap_Status,category,0,3,"Classification of forecast records as left-only, right-only, or shared.",DEFINED
+forecast_grain_overlap,Records,int64,0,3,Number of records represented.,DEFINED
+forecast_validation_conclusion,Audit_Item,object,0,9,Forecast validation audit item.,DEFINED
+forecast_validation_conclusion,Result,object,0,9,Recorded result of the forecast validation audit.,DEFINED
