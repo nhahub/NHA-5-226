@@ -1,0 +1,10 @@
+DEPI_Section,Requirement,Status,Evidence_or_Gap
+Planning,Proposal plan roles and risks,PARTIAL,Proposal and planned timeline included; actual dates and contributions require confirmation.
+Literature,Review and feedback,PARTIAL,Phases 1–3 contains references; instructor feedback and grading criteria are not supplied.
+Requirements,Stakeholders stories functional and nonfunctional requirements,INCLUDED,Phases 1–3 document; stakeholder acceptance not recorded.
+Design,ERD and system/data flow,PARTIAL,Warehouse ERD and workflow diagrams included; instructor must confirm diagram scope.
+UI,Wireframes and accessibility,PARTIAL,Actual dashboard screenshots included; separate wireframes and accessibility acceptance not evidenced.
+Implementation,Python SQL and Power BI,INCLUDED,Project files and run instructions included; deployment environment must be configured.
+Testing,Test plan results and acceptance,PARTIAL,Python tests passed and SQL PASS screenshot included; Power BI refresh and user acceptance evidence pending.
+Presentation,Project-wide presentation and infographic,INCLUDED,Defense PPT and 16:9 infographic in docs.
+Repository,GitHub workflow and permissions,PENDING,Repository publication and version-control history not verified; confirm dataset permissions.

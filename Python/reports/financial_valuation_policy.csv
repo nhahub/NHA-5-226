@@ -1,0 +1,6 @@
+﻿Policy_Item,Approved_Convention,Disclosure
+Reporting currency,USD,Project-approved reporting assumption; source extract does not independently encode currency.
+Cost field,parts_master.unit_cost,Interpreted as Standard Unit Cost.
+Formula,scrap_qty × Standard Unit Cost,Estimated Scrap Material Value (USD).
+Historical costing,Current Parts Master cost,Used because effective-dated historical cost data is not supplied.
+Limitations,"Estimated material value, not accounting loss","Excludes freight, labor, overhead, disposal, recovery and residual value."

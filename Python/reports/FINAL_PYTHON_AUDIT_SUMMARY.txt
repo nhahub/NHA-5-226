@@ -1,0 +1,18 @@
+DEPI PYTHON WORKSTREAM — FINAL RELEASE AUDIT
+================================================
+Release: Supplier_Performance_Python_DEPI_FINAL
+Notebook: executed end-to-end from a fresh copy with only four raw CSV inputs.
+Code cells executed: 107
+Execution errors: 0
+Cleaned source datasets: 4/4 recreated and row counts preserved.
+Independent raw-to-scorecard reconciliation: 9/9 measures match across 40 suppliers.
+Scrap valuation: 809,690.47 USD (project-approved reporting assumption; Standard Unit Cost basis).
+Analytical outputs: 14 tables.
+Data Dictionary: 168 rows.
+SQL handoff schema: 168 rows.
+Forecast exact Date-Site-Part overlap: 0; paired forecast accuracy comparison unsupported.
+
+IMPORTANT SCOPE BOUNDARY:
+This audit concerns the Python workstream; it does not establish full DEPI capstone sign-off.
+The project-wide deliverables and remaining confirmations are tracked in the updated traceability
+matrix and the root docs/06_Submission_Checklist.md.

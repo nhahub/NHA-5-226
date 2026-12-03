@@ -1,0 +1,5 @@
+﻿Validation,Value,Unit_or_Status
+Independent recomputation from cleaned incidents and Parts Master,809690.47,USD
+Quality incident count,368,incidents
+Total scrap quantity,456,units
+Reconciles to enriched incidents and supplier quality scorecard,PASS,validation

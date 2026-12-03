@@ -1,0 +1,10 @@
+﻿Metric,Source_Grain,Coverage,Status,Result
+Total_Orders,PO grain,All 40 suppliers,PASS,Exact match
+On_Time_Orders,PO grain,All 40 suppliers,PASS,Exact match
+Late_Orders,PO grain,All 40 suppliers,PASS,Exact match
+Fully_Received_Orders,PO grain,All 40 suppliers,PASS,Exact match
+OTIF_Orders,PO grain,All 40 suppliers,PASS,Exact match
+Total_Ordered_Qty,PO grain,All 40 suppliers,PASS,Exact match
+Total_Received_Qty,PO grain,All 40 suppliers,PASS,Exact match
+Total_Incidents,Incident grain,All 40 suppliers,PASS,Exact match
+Total_Scrap_Qty,Incident grain,All 40 suppliers,PASS,Exact match
