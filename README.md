@@ -41,7 +41,7 @@ Python produces clean source-level datasets and analytical reference outputs. SQ
 | [Python](Python/) | Analysis notebook, source and cleaned data, tests and analytical outputs |
 | [SQL](SQL/) | SQL Server build, validation, warehouse diagram and documentation |
 | [Power BI](Power%20BI/) | Power BI report, saved screenshots and usage guide |
-| [docs](docs/) | Project planning, design, evidence, infographic and user guidance |
+| [docs](docs/) | Project planning, design, evidence, infographic, Final Project Presentation and user guidance |
 | Project proposal, phases and timeline | Planning and DEPI project deliverables at repository root |
 
 Keep the internal structure described in each folder's README. Add the files and folders before relying on the links above.
